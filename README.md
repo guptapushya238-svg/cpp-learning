@@ -1,2 +1,2 @@
-# cpp-learning
+# Cpp-learning
 My C++ learning journey: fundamentals, practice problems and solutions.
